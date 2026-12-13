@@ -14,7 +14,7 @@ Install Icarus Verilog, then run:
 make test
 ```
 
-The testbench checks ALU-result forwarding, a load-use stall, and a taken-branch flush by running a short machine-code program and checking its data-memory results.
+The testbench checks ALU-result forwarding, a load-use stall, a taken-branch flush, LUI generation, and JAL link forwarding by running a short machine-code program and checking its data-memory results. The same test runs automatically in GitHub Actions for pushes and pull requests.
 
 ## Memory interface
 
